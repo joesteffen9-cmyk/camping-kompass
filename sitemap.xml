@@ -1,7 +1,5 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://camping-kompass.info/</loc>
   </url>
@@ -50,5 +48,28 @@
   <url>
     <loc>https://camping-kompass.info/campingplaetze/camping-muenstertal-erfahrungen/</loc>
   </url>
-
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/camping-reisekostenrechner/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/wohnwagen-reiseplaner/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/wohnmobil-reiseplaner/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/campingurlaub-italien-kosten/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/campingurlaub-spanien-kosten/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/mautkosten-camping/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/camping-etappenplaner-familie/</loc>
+  </url>
+  <url>
+    <loc>https://camping-kompass.info/reiseplaner/spritkosten-wohnwagen/</loc>
+  </url>
 </urlset>
